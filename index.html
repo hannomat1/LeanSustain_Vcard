@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#082E2A">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="LeanSustain">
+<meta name="description" content="Hannah Brief, LeanSustain – Kontakt speichern oder Gespräch buchen.">
+<title>Hannah Brief · LeanSustain</title>
+
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<style>
+  @font-face { font-family: "Manrope"; font-weight: 400 800; font-display: swap; src: url("fonts/Manrope.woff2") format("woff2"); }
+  :root {
+    --petrol-dark: #082E2A; --petrol: #0F4A45; --petrol-mid: #2E6460;
+    --accent: #FF7A45; --text: #F2F7F5; --muted: #B9CCC8; --line: rgba(242,247,245,.12);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  html, body { background: var(--petrol-dark); color: var(--text); }
+  body {
+    font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif; font-weight: 450;
+    -webkit-font-smoothing: antialiased; min-height: 100dvh;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  .app { max-width: 440px; margin: 0 auto; padding: 28px 22px 32px; display: flex; flex-direction: column; gap: 22px; }
+  .logo { width: 150px; height: auto; display: block; }
+  .hero { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; padding-top: 6px; }
+  .portrait { width: 128px; height: 128px; border-radius: 50%; object-fit: cover; display: block; border: 2px solid var(--petrol-mid); }
+  h1 { font-size: 30px; font-weight: 750; letter-spacing: -0.025em; line-height: 1.1; }
+  .role { margin-top: 6px; font-size: 15px; font-weight: 600; color: var(--accent); }
+  .pitch { font-size: 15px; line-height: 1.5; color: var(--muted); max-width: 330px; }
+  .actions { display: flex; flex-direction: column; gap: 10px; }
+  .btn {
+    display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 14px 18px;
+    border-radius: 12px; font: 700 16px/1.2 "Manrope", system-ui, sans-serif; text-decoration: none;
+    transition: transform .1s, background .2s, border-color .2s;
+  }
+  .btn:active { transform: scale(.985); }
+  .btn svg { width: 20px; height: 20px; flex: none; }
+  .btn-primary { background: var(--accent); color: var(--petrol-dark); }
+  .btn-primary:hover { background: #FF8C5E; }
+  .btn-secondary { background: transparent; color: var(--text); border: 1.5px solid rgba(242,247,245,.35); }
+  .btn-secondary:hover { border-color: var(--text); }
+  .btn:focus-visible, .row:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .list { list-style: none; border-top: 1px solid var(--line); }
+  .row { display: flex; align-items: center; gap: 14px; min-height: 58px; padding: 10px 2px; border-bottom: 1px solid var(--line); color: var(--text); text-decoration: none; }
+  .row svg { width: 20px; height: 20px; flex: none; color: var(--accent); }
+  .row span { display: flex; flex-direction: column; gap: 1px; min-width: 0; flex: 1; }
+  .row small { font-size: 12px; font-weight: 600; color: var(--muted); }
+  .row b { font-size: 15px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .row i { font-style: normal; color: var(--muted); font-size: 18px; }
+  .share { display: flex; flex-direction: column; align-items: center; gap: 12px; padding-top: 8px; text-align: center; }
+  .share h2 { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .qr { background: #fff; padding: 16px; border-radius: 14px; }
+  .qr img { width: 176px; height: 176px; display: block; }
+  .share p { font-size: 13px; color: var(--muted); max-width: 280px; line-height: 1.5; }
+  footer { display: flex; justify-content: center; gap: 18px; padding-top: 10px; font-size: 13px; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main class="app">
+  <img class="logo" src="logo-leansustain-hell.svg" alt="LeanSustain" width="150" height="25">
+
+  <section class="hero">
+    <img class="portrait" src="portrait.jpg" alt="Porträt Hannah Brief" width="128" height="128">
+    <div>
+      <h1>Hannah Brief</h1>
+      <p class="role">Beraterin für Lösungsanbieter der Immobilienwirtschaft</p>
+    </div>
+    <p class="pitch">Ich saß auf der Eigentümerseite. Heute helfe ich Anbietern, dort zu überzeugen.</p>
+  </section>
+
+  <div class="actions">
+    <a class="btn btn-primary" href="hannah-brief.vcf" download="Hannah-Brief-LeanSustain.vcf">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>
+      Kontakt speichern
+    </a>
+    <a class="btn btn-secondary" href="https://calendar.app.google/hJn4hmGvggd2cp1N7" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      20-Minuten-Gespräch buchen
+    </a>
+  </div>
+
+  <ul class="list">
+    <li><a class="row" href="mailto:hannah@leansustain.de">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+      <span><small>E-Mail</small><b>hannah@leansustain.de</b></span><i aria-hidden="true">›</i></a></li>
+    <li><a class="row" href="tel:+4915144900768">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+      <span><small>Telefon</small><b>+49 1514 4900768</b></span><i aria-hidden="true">›</i></a></li>
+    <li><a class="row" href="https://www.linkedin.com/in/hannah-brief-a93555134/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 20.5h-3.5v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.5v6.3zM5.3 7.4a2.1 2.1 0 1 1 0-4.1 2.1 2.1 0 0 1 0 4.1zm1.8 13.1H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>
+      <span><small>LinkedIn</small><b>Hannah Brief</b></span><i aria-hidden="true">›</i></a></li>
+    <li><a class="row" href="https://leansustain.de/">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      <span><small>Website</small><b>leansustain.de</b></span><i aria-hidden="true">›</i></a></li>
+  </ul>
+
+  <section class="share" aria-labelledby="share-title">
+    <h2 id="share-title">Karte weitergeben</h2>
+    <div class="qr"><img src="qr-karte.svg" alt="QR-Code zu leansustain.de/karte" width="176" height="176"></div>
+    <p>Mit der Handykamera scannen, dann „Kontakt speichern“ tippen.</p>
+  </section>
+
+  <footer><a href="https://leansustain.de/impressum.html">Impressum</a><a href="https://leansustain.de/datenschutz.html">Datenschutz</a></footer>
+</main>
+</body>
+</html>
